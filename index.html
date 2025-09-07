@@ -1,188 +1,278 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soumara Tech</title>
-  <!-- Google Icons -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
-  <!-- Google Fonts -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<div class="container">
-  <a href="#" class="Logo">Soumara Tech</a>
-  <div class="hamburger" onclick="toggleMenu(this)">
-    <span></span><span></span><span></span>
-  </div>
-  <nav class="navmenu">
-    <ul>
-      <li><a href="#">Accueil</a></li>
-      <li><a href="#">About</a></li>
-      <li class="menu-deroulant" onclick="toggleDropdown(this)">
-        <a href="#">Service</a>
-        <ul class="sous-menu">
-          <li><a href="#">Bussiness Management</a></li>
-          <li><a href="#">Data Analytic</a></li>
-          <li><a href="#">Digital Market</a></li>
-          <li><a href="#">Website Development</a></li>
-          <li><a href="#">UI/UX</a></li>
-          <li><a href="#">Graphic Designer</a></li>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soumara Tech</title>
+    <!-- Google Icons -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <!-- Google Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <a href="#" class="Logo">Techno ABU AISHA</a>
+      <div class="hamburger" onclick="toggleMenu(this)">
+        <span></span><span></span><span></span>
+      </div>
+      <nav class="navmenu">
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">About</a></li>
+          <li class="menu-deroulant" onclick="toggleDropdown(this)">
+            <a href="#">Service</a>
+            <ul class="sous-menu">
+              <li><a href="#">Bussiness Management</a></li>
+              <li><a href="#">Data Analytic</a></li>
+              <li><a href="#">Digital Market</a></li>
+              <li><a href="#">Website Development</a></li>
+              <li><a href="#">UI/UX</a></li>
+              <li><a href="#">Graphic Designer</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Contact</a></li>
         </ul>
-      </li>
-      <li><a href="#">Contact</a></li>
-    </ul>
-  </nav>
-</div>
+      </nav>
+    </div>
 
-<!-- Hero -->
-<div class="mon-image">
-  <h1>Bienvenue </h1>
-  <div class="cta">
-    <button>Commencer</button>
-  </div>
-</div>
-  <!-- About -->
-  <section class="about-us">
-    <div class="about">
-      <img src="assets/2672292.jpg" class="pic" alt="About image">
-      <div class="text">
-        <h2>À propos de nous</h2>
-        <p>Bienvenue sur Soumara Services. Nous sommes une agence spécialisée dans l’informatique, le design et le développement web. Notre mission est d’accompagner particuliers, entreprises et organisations dans leur transformation digitale en proposant des solutions modernes, adaptées et efficaces.</p>
-        <a href="#" class="hire">Decouvrer nous</a>
+    <!-- Hero -->
+    <div class="mon-image">
+      <h1>Bienvenue</h1>
+      <div class="cta">
+        <button>Commencer</button>
       </div>
     </div>
-  </section>
+    <!-- About -->
+    <section class="about-us">
+      <div class="about">
+        <img src="assets/2672292.jpg" class="pic" alt="About image" />
+        <div class="text">
+          <h2>À propos de nous</h2>
+          <p>
+            Bienvenue chez Abu Aisha Robotics. Nous sommes une plateforme
+            technologique spécialisée dans la robotique avancée,
+            l’automatisation intelligente et l’intégration de systèmes
+            innovants. Notre mission est d’accompagner particuliers, entreprises
+            et institutions dans leur transition vers l’industrie du futur en
+            concevant des solutions robotiques modernes, sur mesure et
+            performantes.
+          </p>
+          <a href="#" class="hire">Decouvrer nous</a>
+        </div>
+      </div>
+    </section>
 
-  <!-- Services -->
-  <div class="service">
-    <h2>Nos Services</h2>
-    <div class="img-service"></div>
-  </div>
+    <!-- Services -->
+    <div class="service">
+      <h2>Nos Services</h2>
+      <div class="img-service"></div>
+    </div>
 
-  <div class="card-container">
-    <div class="card">
-      <img src="assets/icons/investment.png" alt="Bussiness Management" class="card-img">
-      <div class="card-content">
-        <h2 class="card-title"> Bussiness Management </h2>
-        <button class="card-button" onclick="toggleModal(1)">En savoir plus...</button>
+    <div class="card-container">
+      <div class="card">
+        <img
+          src="assets/icons/investment.png"
+          alt="Bussiness Management"
+          class="card-img"
+        />
+        <div class="card-content">
+          <h2 class="card-title">
+            🔧 Services de Développement et d’Intégration Robotique
+          </h2>
+          <button class="card-button" onclick="toggleModal(1)">
+            En savoir plus...
+          </button>
+        </div>
+      </div>
+      <div class="card">
+        <img
+          src="assets/icons/analysis.png"
+          alt="Data Analytic"
+          class="card-img"
+        />
+        <div class="card-content">
+          <h2 class="card-title">
+            🤖 Automatisation et Intelligence Artificielle
+          </h2>
+          <button class="card-button" onclick="toggleModal(2)">
+            En savoir plus...
+          </button>
+        </div>
+      </div>
+      <div class="card">
+        <img
+          src="assets/icons/social-media.png"
+          alt="Digital Market"
+          class="card-img"
+        />
+        <div class="card-content">
+          <h2 class="card-title">📡 Systèmes embarqués et IoT</h2>
+          <button class="card-button" onclick="toggleModal(3)">
+            En savoir plus...
+          </button>
+        </div>
+      </div>
+      <div class="card">
+        <img
+          src="assets/icons/web-development.png"
+          alt="Website Development"
+          class="card-img"
+        />
+        <div class="card-content">
+          <h2 class="card-title">🧪 Recherche, Prototypage et Conseil</h2>
+          <button class="card-button" onclick="toggleModal(4)">
+            En savoir plus...
+          </button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/icons/creative.png" alt="UI/UX" class="card-img" />
+        <div class="card-content">
+          <h2 class="card-title">🎓 Formation & Support</h2>
+          <button class="card-button" onclick="toggleModal(5)">
+            En savoir plus...
+          </button>
+        </div>
+      </div>
+      <div class="card">
+        <img
+          src="assets/icons/designer.png"
+          alt="Graphic Designer"
+          class="card-img"
+        />
+        <div class="card-content">
+          <h2 class="card-title">Développement de logiciels embarqués</h2>
+          <button class="card-button" onclick="toggleModal(6)">
+            En savoir plus...
+          </button>
+        </div>
       </div>
     </div>
-    <div class="card">
-      <img src="assets/icons/analysis.png" alt="Data Analytic" class="card-img">
-      <div class="card-content">
-        <h2 class="card-title">Data Analytic</h2>
-        <button class="card-button" onclick="toggleModal(2)">En savoir plus...</button>
+    <!-- Modals -->
+    <div id="modal-1" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal(1)">&times;</span>
+        <h2>🔧 Services de Développement et d’Intégration Robotique</h2>
+        <p>
+          Conception de robots sur mesure → Création de robots adaptés à des
+          besoins spécifiques : robots mobiles, bras robotisés, drones, etc.
+          Intégration de systèmes robotiques industriels → Installation et
+          configuration de robots dans les chaînes de production (ex : bras
+          manipulateurs, AGV, etc.). Développement de logiciels embarqués →
+          Programmation des microcontrôleurs, firmware, et systèmes temps réel
+          pour robots.
+        </p>
       </div>
     </div>
-    <div class="card">
-      <img src="assets/icons/social-media.png" alt="Digital Market" class="card-img">
-      <div class="card-content">
-        <h2 class="card-title">Digital Market</h2>
-        <button class="card-button" onclick="toggleModal(3)">En savoir plus...</button>
+    <div id="modal-2" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal(2)">&times;</span>
+        <h2>🤖 Automatisation et Intelligence Artificielle</h2>
+        <p>
+          Automatisation de processus industriels (RPA & robotique physique) →
+          Réduction des tâches manuelles grâce à l'automatisation robotisée.
+          Implémentation d’IA pour robots autonomes → Vision par ordinateur,
+          navigation autonome, apprentissage machine pour la prise de décision.
+          Reconnaissance d’objets et traitement d’images → Applications dans la
+          robotique de surveillance, inspection ou logistique.
+        </p>
       </div>
     </div>
-    <div class="card">
-      <img src="assets/icons/web-development.png" alt="Website Development" class="card-img">
-      <div class="card-content">
-        <h2 class="card-title">Website Development</h2>
-        <button class="card-button" onclick="toggleModal(4)">En savoir plus...</button>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/icons/creative.png" alt="UI/UX" class="card-img">
-      <div class="card-content">
-        <h2 class="card-title">UI/UX</h2>
-        <button class="card-button" onclick="toggleModal(5)">En savoir plus...</button>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/icons/designer.png" alt="Graphic Designer" class="card-img">
-      <div class="card-content">
-        <h2 class="card-title">Graphic Designer</h2>
-        <button class="card-button" onclick="toggleModal(6)">En savoir plus...</button>
-      </div>
-    </div>
-  </div>
-<!-- Modals --> 
- <div id="modal-1" class="modal"> 
-    <div class="modal-content"> 
-        <span class="close" onclick="closeModal(1)">&times;</span> 
-        <h2>Bussiness Management</h2> <p>Nous accompagnons les entreprises dans la gestion et l’optimisation de leurs activités grâce à des solutions numériques efficaces. De la planification stratégique à l’organisation opérationnelle, nous proposons des outils et des méthodes pour améliorer la productivité, faciliter la prise de décision et assurer une meilleure gestion des ressources. Notre objectif est d’aider votre entreprise à atteindre ses objectifs plus rapidement et de manière durable.</p> 
-    </div> 
-</div> 
-<div id="modal-2" class="modal"> 
-    <div class="modal-content"> 
-        <span class="close" onclick="closeModal(2)">&times;</span> 
-        <h2>Data Analytic</h2> <p>Nous aidons les entreprises à transformer leurs données en informations exploitables. Grâce à l’analyse de données, nous identifions les tendances, mesurons la performance et fournissons des rapports clairs pour guider vos décisions stratégiques. De la collecte à la visualisation, nous mettons en place des solutions adaptées pour vous permettre de mieux comprendre votre marché et d’anticiper les opportunités.</p> 
-    </div> 
-</div> 
-<div id="modal-3" class="modal"> 
-    <div class="modal-content"> 
+    <div id="modal-3" class="modal">
+      <div class="modal-content">
         <span class="close" onclick="closeModal(3)">&times;</span>
-         <h2>Digital Market</h2> <p>Nous accompagnons les entreprises dans la promotion de leurs produits et services à travers des stratégies numériques innovantes. 
-            De la gestion des réseaux sociaux au référencement (SEO/SEA), en passant par la publicité en ligne et l’email marketing, nous mettons en place des campagnes ciblées pour accroître votre visibilité, attirer de nouveaux clients et renforcer votre image de marque sur le web.</p>
-    </div> 
-</div> 
-<div id="modal-4" class="modal"> 
-    <div class="modal-content"> 
-        <span class="close" onclick="closeModal(4)">&times;</span> 
-        <h2>Website Development</h2> <p>Nous concevons et développons des sites web modernes, rapides et adaptés à vos besoins. 
-            Qu’il s’agisse d’un site vitrine, d’un blog, d’une boutique en ligne (e-commerce) ou d’une plateforme sur mesure, nous utilisons les dernières technologies pour offrir une expérience utilisateur fluide, responsive et sécurisée. 
-            Notre objectif est de transformer vos idées en une présence digitale professionnelle qui reflète votre identité et attire vos clients.</p> 
-    </div> 
-</div> 
-<div id="modal-5" class="modal"> 
-    <div class="modal-content"> 
-        <span class="close" onclick="closeModal(5)">&times;</span> 
-        <h2>UI/UX</h2> <p>Nous créons des interfaces utilisateur intuitives et esthétiques tout en optimisant l’expérience utilisateur (UX). Notre objectif est de rendre chaque interaction fluide, agréable et efficace, que ce soit pour des applications web, mobiles ou des logiciels. 
-            Nous combinons design moderne, ergonomie et compréhension des besoins des utilisateurs pour transformer vos idées en produits numériques performants et engageants.</p>
-    </div> 
-</div> 
-<div id="modal-6" class="modal"> 
-    <div class="modal-content"> 
-        <span class="close" onclick="closeModal(6)">&times;</span> 
-        <h2>Graphic Designer</h2> <p>Notre équipe de designers graphiques conçoit des visuels percutants et créatifs pour valoriser votre image de marque. 
-            Nous réalisons des logos, affiches, bannières, brochures et tout support visuel nécessaire à la communication de votre entreprise. Chaque création allie esthétisme et pertinence, afin de capter l’attention de votre public et renforcer l’identité de votre marque.</p> 
-    </div> 
-</div>
-  <!-- Contact -->
-  <section class="contact-section">
-    <h2>Nous contacter</h2>
-    <form id="contact-form">
-      <div class="form-group">
-        <label for="name">Nom :</label>
-        <input type="text" id="name" name="name" required>
-      </div>
-      <div class="form-group">
-        <label for="email">Email :</label>
-        <input type="email" id="email" name="email" required>
-      </div>
-      <div class="form-group">
-        <label for="message">Message :</label>
-        <textarea id="message" name="message" rows="4" required></textarea>
-      </div>
-      <button type="submit">Envoyer</button>
-    </form>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2025 Soumara Tech. Tous droits réservés.</p>
-      <div class="footer-links">
-        <a href="#politique">Politique de confidentialité</a>
-        <a href="#conditions">Conditions d'utilisation</a>
+        <h2>📡 Systèmes embarqués et IoT</h2>
+        <p>
+          Conception de systèmes embarqués pour robots intelligents →
+          Intégration de capteurs, modules de communication (WiFi, LoRa, 5G).
+          Surveillance et contrôle à distance de robots via IoT → Interface web
+          ou mobile pour piloter des robots à distance en temps réel.
+        </p>
       </div>
     </div>
-  </footer>
+    <div id="modal-4" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal(4)">&times;</span>
+        <h2>🧪 Recherche, Prototypage et Conseil</h2>
+        <p>
+          Prototypage rapide de robots (avec impression 3D) → Création de
+          maquettes fonctionnelles pour tests ou démonstrations. Conseil en
+          innovation robotique → Accompagnement des entreprises dans la mise en
+          place de solutions robotiques. Études de faisabilité et audits
+          technologiques → Analyse technique avant intégration de la robotique
+          dans un environnement donné.
+        </p>
+      </div>
+    </div>
+    <div id="modal-5" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal(5)">&times;</span>
+        <h2>🎓 Formation & Support</h2>
+        <p>
+          Formations en robotique et programmation → Ateliers pour étudiants,
+          professionnels ou passionnés (Arduino, ROS, Python, etc.). Support
+          technique et maintenance robotique → Suivi, mise à jour logicielle et
+          réparation de robots.
+        </p>
+      </div>
+    </div>
+    <div id="modal-6" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal(6)">&times;</span>
+        <h2>Développement de logiciels embarqués</h2>
+        <p>
+          Chez Abu Aisha Robotics, nous concevons et développons des logiciels
+          embarqués sur mesure pour alimenter l’intelligence et les
+          fonctionnalités de vos systèmes robotiques. Ces logiciels sont
+          intégrés directement dans les microcontrôleurs, microprocesseurs ou
+          systèmes sur puce (SoC) qui pilotent vos robots et dispositifs
+          automatisés. Notre expertise couvre une variété de plateformes
+          matérielles et de langages de programmation, nous permettant de créer
+          des solutions optimisées pour des applications spécifiques. Nous
+          utilisons des langages tels que C, C++, Python, et des environnements
+          de développement comme Arduino, Raspberry Pi, et ROS (Robot Operating
+        </p>
+      </div>
+    </div>
+    <!-- Contact -->
+    <section class="contact-section">
+      <h2>Nous contacter</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Nom :</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email :</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message :</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
 
-  <!-- Scripts -->
-  <script src="script.js">
-   
-  </script>
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2025 Techno Abu aisha. Tous droits réservés.</p>
+        <div class="footer-links">
+          <a href="#politique">Politique de confidentialité</a>
+          <a href="#conditions">Conditions d'utilisation</a>
+        </div>
+      </div>
+    </footer>
 
-</body>
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
 </html>
